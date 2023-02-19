@@ -1,1 +1,1 @@
-Deploy the server to a virtual machine(ec2, digitalocean droplet)
+Deploy the server to a virtual machine(ec2, digital ocean droplet etc) using [caddy](https://caddyserver.com) server. 
