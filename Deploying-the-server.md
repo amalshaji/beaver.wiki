@@ -1,0 +1,1 @@
+Deploy the server to a virtual machine(ec2, digitalocean droplet)
