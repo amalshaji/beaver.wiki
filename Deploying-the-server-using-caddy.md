@@ -79,7 +79,7 @@ You need the following files to deploy the beaver server
 To access the admin dashboard, you need to create a superuser. 
 
 ```shell
-docker run -it -v $PWD/data:/app/ amalshaji/beaver:0.0.1 createsuperuser
+docker compose run beaver createsuperuser
 ```
 
 This will take you through the prompt to create the superuser.
