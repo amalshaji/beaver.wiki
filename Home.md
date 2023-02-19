@@ -1,1 +1,1 @@
-Beaver is a ngrok alternative, it lets you quickly expose local ports to the internet over public URLs. 
+Beaver is a mini ngrok alternative, it lets you quickly expose local ports to the internet over public URLs. 
