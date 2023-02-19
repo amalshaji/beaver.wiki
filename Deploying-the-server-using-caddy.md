@@ -125,7 +125,11 @@ tunnels:
 Start the client,
 
 ```shell
-./beaver start --all
+➜ ./beaver start --all
+2023/02/19 13:53:41 Creating tunnel connection for :9000
+2023/02/19 13:53:41 Creating tunnel connection for :8000
+2023/02/19 13:53:41 Tunnel connected https://test-subdomain-2.example.com -> http://localhost:9000
+2023/02/19 13:53:41 Tunnel connected https://test-subdomain-1.example.com -> http://localhost:8000
 ```
 
 This will start all the services listed in the client config file. 
