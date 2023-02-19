@@ -1,1 +1,1 @@
-Deploy the server to a virtual machine(ec2, digital ocean droplet etc) using [caddy](https://caddyserver.com) server. 
+Deploy the server to a virtual machine(ec2, digital ocean droplet etc) using [caddy](https://caddyserver.com) reverse proxy. 
