@@ -74,7 +74,7 @@ You need the following files to deploy the beaver server.
   }
   ```
 
-## Createsuperuser
+## Create the superuser
 
 To access the admin dashboard, you need to create a superuser. 
 
